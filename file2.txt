@@ -1,1 +1,2 @@
-Content of the second file
+Content of second file
+Some more changes to the file
