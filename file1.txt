@@ -1,1 +1,2 @@
 Content of first file
+Some more changes to the file
