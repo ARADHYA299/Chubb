@@ -1,1 +1,2 @@
 Minimum balance : 50000
+The minimum balance requirement for this account is 50,000. Please ensure that your account maintains this balance to avoid any penalties or fees.
